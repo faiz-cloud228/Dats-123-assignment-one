@@ -1,0 +1,505 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# QUESTION ONE: Strings and Collections"
+      ],
+      "metadata": {
+        "id": "QAlwtdYQjcr5"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "a).Count the number of words"
+      ],
+      "metadata": {
+        "id": "rhqxEy45kBM-"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "sentence = \"Data Structures and Algorithms are important in problem solving\"\n",
+        "\n",
+        "# Count words\n",
+        "word_count = len(sentence.split())\n",
+        "\n",
+        "print(\"Number of words:\", word_count)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "lZBzgS5AmZWt",
+        "outputId": "523fb15a-6d3e-4c3f-a550-b58353903ed7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Number of words: 9\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "b).Reverse the number of words"
+      ],
+      "metadata": {
+        "id": "MDesKQ-Qmd6l"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "sentence = \"Data Structures and Algorithms are important in problem solving\"\n",
+        "\n",
+        "# Reverse the order of words\n",
+        "reversed_sentence = \" \".join(sentence.split()[::-1])\n",
+        "\n",
+        "print(\"Reversed sentence:\", reversed_sentence)"
+      ],
+      "metadata": {
+        "id": "WoU9hGgnm373"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "c).Replace the word \"problem\" with \"software\""
+      ],
+      "metadata": {
+        "id": "06UUlICun9Jy"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "# Replace word\n",
+        "new_sentence = sentence.replace(\"problem\", \"software\")\n",
+        "\n",
+        "print(\"Updated sentence:\", new_sentence)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "457WOkySoPx2",
+        "outputId": "0559c8d5-dbfd-41fc-836e-d332e37eba2a"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Updated sentence: Data Structures and Algorithms are important in software solving\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "QUESTION TWO: ALGORITHM ANALYSIS"
+      ],
+      "metadata": {
+        "id": "x-05hOdgpQ4P"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "a).Asymptotic Notations (Write in Markdown)"
+      ],
+      "metadata": {
+        "id": "cPWj78OlqxIZ"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Big-O Notation (O)\n",
+        "Describes the worst-case time complexity of an algorithm.\n",
+        "Big-Theta Notation (Θ)\n",
+        "Describes the average-case or exact bound.\n",
+        "Big-Omega Notation (Ω)\n",
+        "Describes the best-case time complexity."
+      ],
+      "metadata": {
+        "id": "XjMnXs-0qlPD"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "b).Analyze the code"
+      ],
+      "metadata": {
+        "id": "6AtwXkJkq9lV"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "n = 5  # You can change this to any number\n",
+        "\n",
+        "for i in range(n):\n",
+        "    for j in range(n):\n",
+        "        print(i, j)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "GqgRcb0QrarI",
+        "outputId": "17de8bab-ceab-497f-ef14-a346d941b698"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "0 0\n",
+            "0 1\n",
+            "0 2\n",
+            "0 3\n",
+            "0 4\n",
+            "1 0\n",
+            "1 1\n",
+            "1 2\n",
+            "1 3\n",
+            "1 4\n",
+            "2 0\n",
+            "2 1\n",
+            "2 2\n",
+            "2 3\n",
+            "2 4\n",
+            "3 0\n",
+            "3 1\n",
+            "3 2\n",
+            "3 3\n",
+            "3 4\n",
+            "4 0\n",
+            "4 1\n",
+            "4 2\n",
+            "4 3\n",
+            "4 4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "QUESTION THREE: SEARCHING AND SORTING"
+      ],
+      "metadata": {
+        "id": "iL3mqt0arfGU"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "a).Linear Search"
+      ],
+      "metadata": {
+        "id": "n_a0Rs0Or00j"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def linear_search(arr, target):\n",
+        "    for i in range(len(arr)):\n",
+        "        if arr[i] == target:\n",
+        "            return i\n",
+        "    return -1\n",
+        "\n",
+        "numbers = [5, 3, 8, 4, 2]\n",
+        "print(\"Linear Search Result:\", linear_search(numbers, 8))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "roaKg-HVr8WA",
+        "outputId": "0c62415a-35c2-44fe-97d2-be52edd6423a"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Linear Search Result: 2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "b).Binary Search (Array Must Be Sorted)"
+      ],
+      "metadata": {
+        "id": "DZwksw3isV98"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "def binary_search(arr, target):\n",
+        "    left = 0\n",
+        "    right = len(arr) - 1\n",
+        "\n",
+        "    while left <= right:\n",
+        "        mid = (left + right) // 2\n",
+        "\n",
+        "        if arr[mid] == target:\n",
+        "            return mid\n",
+        "        elif arr[mid] < target:\n",
+        "            left = mid + 1\n",
+        "        else:\n",
+        "            right = mid - 1\n",
+        "\n",
+        "    return -1\n",
+        "\n",
+        "sorted_numbers = sorted(numbers)\n",
+        "print(\"Binary Search Result:\", binary_search(sorted_numbers, 8))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BOPHBD1YsfW1",
+        "outputId": "cdc2d250-1b98-4bb3-9ca4-4e87938b6b16"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Binary Search Result: 4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "c). Bubble sort"
+      ],
+      "metadata": {
+        "id": "IpY8A70GsoXr"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def bubble_sort(arr):\n",
+        "    n = len(arr)\n",
+        "    for i in range(n):\n",
+        "        for j in range(0, n - i - 1):\n",
+        "            if arr[j] > arr[j + 1]:\n",
+        "                arr[j], arr[j + 1] = arr[j + 1], arr[j]\n",
+        "    return arr\n",
+        "\n",
+        "print(\"Bubble Sort Result:\", bubble_sort(numbers.copy()))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "B-A0lauostNM",
+        "outputId": "0a59dc1d-10c7-4012-eb14-f11c0f676a87"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Bubble Sort Result: [2, 3, 4, 5, 8]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "QUESTION FOUR: Linked List Implementation"
+      ],
+      "metadata": {
+        "id": "-zM-cN9ms6CJ"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "class Node:\n",
+        "    def __init__(self, data):\n",
+        "        self.data = data\n",
+        "        self.next = None\n",
+        "\n",
+        "\n",
+        "class LinkedList:\n",
+        "    def __init__(self):\n",
+        "        self.head = None\n",
+        "\n",
+        "    def insert_at_beginning(self, data):\n",
+        "        new_node = Node(data)\n",
+        "        new_node.next = self.head\n",
+        "        self.head = new_node\n",
+        "\n",
+        "    def insert_at_end(self, data):\n",
+        "        new_node = Node(data)\n",
+        "        if not self.head:\n",
+        "            self.head = new_node\n",
+        "            return\n",
+        "\n",
+        "        temp = self.head\n",
+        "        while temp.next:\n",
+        "            temp = temp.next\n",
+        "        temp.next = new_node\n",
+        "\n",
+        "    def display(self):\n",
+        "        temp = self.head\n",
+        "        while temp:\n",
+        "            print(temp.data, end=\" -> \")\n",
+        "            temp = temp.next\n",
+        "        print(\"None\")\n",
+        "\n",
+        "\n",
+        "# Testing\n",
+        "ll = LinkedList()\n",
+        "ll.insert_at_beginning(10)\n",
+        "ll.insert_at_end(20)\n",
+        "ll.insert_at_end(30)\n",
+        "ll.display()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "NxgmQHpjs7_0",
+        "outputId": "454e1513-cd0a-4dde-b10b-47be86fd8372"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "10 -> 20 -> 30 -> None\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "QUESTION FIVE: Real World Application"
+      ],
+      "metadata": {
+        "id": "Jx0PRjhjtEa4"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "a). Suitable Data Structure"
+      ],
+      "metadata": {
+        "id": "2GmRHa28tGJ4"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Queue\n",
+        "Reason: Students are served in First In First Out (FIFO) order."
+      ],
+      "metadata": {
+        "id": "SkQot6e2tUnt"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "b). Queue Simulation"
+      ],
+      "metadata": {
+        "id": "3YCToYs_tXl1"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "from collections import deque\n",
+        "\n",
+        "queue = deque()\n",
+        "\n",
+        "# Add students\n",
+        "queue.append(\"Student A\")\n",
+        "queue.append(\"Student B\")\n",
+        "queue.append(\"Student C\")\n",
+        "\n",
+        "print(\"Current Queue:\", list(queue))\n",
+        "\n",
+        "# Serve student\n",
+        "served = queue.popleft()\n",
+        "print(\"Served:\", served)\n",
+        "\n",
+        "print(\"Updated Queue:\", list(queue))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "M3zXQjzQthwl",
+        "outputId": "c1c12bf6-3693-43ec-ec69-e63a2bd959ef"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Current Queue: ['Student A', 'Student B', 'Student C']\n",
+            "Served: Student A\n",
+            "Updated Queue: ['Student B', 'Student C']\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
